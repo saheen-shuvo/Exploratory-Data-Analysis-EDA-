@@ -39,4 +39,3 @@ upper_bound_fare = Q3_fare + 1.5 * IQR_fare
 
 # Identify outliers for Fare
 outliers_fare = X_train[(X_train['Fare'] < lower_bound_fare) | (X_train['Fare'] > upper_bound_fare)]
-
