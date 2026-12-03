@@ -4,6 +4,7 @@
     "figsize",
     "histplot",
     "kdeplot",
+    "pclass",
     "xlabel",
     "ydata",
     "ylabel"
