@@ -6,6 +6,7 @@
     "interquartile",
     "kdeplot",
     "pclass",
+    "varbose",
     "xlabel",
     "ydata",
     "ylabel"
